@@ -2,6 +2,8 @@
 
 An embedded C++ project built on the **Arduino Mega 2560** using **PlatformIO**. This system implements a state-based infrared (IR) controller that manages the power state and per-channel PWM brightness of an RGB LED via an NEC-protocol IR remote.
 
+<img width="1000" height="750" alt="df52b998-0d3e-4c80-8fc3-481d5caaf70b" src="https://github.com/user-attachments/assets/56fe6e84-cd85-43b7-ba93-457b6390af76" />
+
 ## Features
 * **State-Gated Input:** All color selection and brightness commands are locked when the system is powered off (`onValue == false`), responding only to the Power toggle button.
 * **Per-Channel PWM Dimming:** Independent 5-step brightness control (0–255 in increments of 51) for Red, Green, and Blue channels.
